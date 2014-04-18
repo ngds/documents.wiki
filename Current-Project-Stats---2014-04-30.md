@@ -2,7 +2,7 @@
 NGDS is currently harvesting 24,648 metadata records from http://geothermal.smu.edu/geoportal/csw.  
 19 of these metadata records describe and provide links to NGDS tier 3 web services. These 19 WFS/WMS have a total of 3,160,341 data points. The breakdown for the data types for those services are as follows:  
 data points | data type
-----------------------------
+-----------------------
 906,940 | well headers   
 83,112 | heat flow  
 343 | radiogenic heat production  
