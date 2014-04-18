@@ -42,5 +42,5 @@ The following are websites provided by AASG subrecipient Shawn Naylor, Indiana G
 Overview of geothermal resources: http://igs.indiana.edu/Geothermal/  
 Ground source heat pumps and geology in Indiana: http://igs.indiana.edu/Geothermal/HeatPumps.cfm      
 The Indiana Shallow Geothermal Monitoring Network: http://igs.indiana.edu/Geothermal/ShallowGeothermal.cfm   
-Geothermal downloads: http://igs.indiana.edu/Geothermal/Resources.cfm  
+Downloads of IN contributions to NGDS: http://igs.indiana.edu/Geothermal/Resources.cfm  
  
