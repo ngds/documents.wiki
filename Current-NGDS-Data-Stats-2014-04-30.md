@@ -27,6 +27,7 @@ These records include 324 NGDS tier 3 web services having 6,332,419 data points.
 State data collection efforts succeed in collecting and submitting, processing and integrating XX% of the data proposed in the state's Statements of Work.  
   
 Web applications built by AASG subrecipients using NGDS data and services include the follows:
+  
 application | URL
 ---------- | --------
 University of Nevada, Reno Interactive Geothermal Maps | http://www.nbmg.unr.edu/Geothermal/InteractiveMaps.html 
