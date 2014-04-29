@@ -1,30 +1,15 @@
-## SMU
-NGDS is currently harvesting 24,648 metadata records from http://geothermal.smu.edu/geoportal/csw.  
-19 of these metadata records describe and provide links to NGDS tier 3 web services. These 19 WFS/WMS have a total of 3,160,341 data points. The breakdown for the data types for those services are as follows: 
- 
-data points | data type
---------- | ---------
-906,940 | well headers   
-83,112 | heat flow  
-343 | radiogenic heat production  
-38,472 | fluid production  
-5,582 | well logs  
-137 | geologic reservoirs   
-135,048 | borehole temperatures  
-949,089 | well tests  
-41,618 | thermal conductivity  
-1,000,000 | fluid flux injection/disposal  
-  
+NGDS documents with requirements, user stories, architectural design and other related documents for the NGDS project at https://github.com/ngds/documents.
 
-## GDR
-Harvesting 922 documents metadata records from http://gdr.openei.org/csw. 
+NIAB installation script and documents are available at https://github.com/ngds/install-and-run and http://ngds.github.io/install-and-run/NGDS_Installation_Documentation.htm.
 
+NIAB developer documents are located in organized wiki pages at https://github.com/ngds/ckanext-ngds/wiki.
+
+CKAN development code for NIAB and the user interface (http://www.geothermaldata.org) are available at https://github.com/ngds/ckanext-ngds tagged as v1.0.1. 
 
 ## AASG
-NGDS is currently harvesting 7,596 metadata records from http://catalog.usgin.org/geothermal/csw.  
-These records include 324 NGDS tier 3 web services having 6,332,419 data points. An additional 162 WMS-only resources give access to digital maps.  
+NGDS is currently harvesting 7,596 State Geothermal metadata records from http://catalog.usgin.org/geothermal/csw. These records include 561 NGDS tier 3 web services having 6,797,282 data points. An additional 162 WMS-only resources give access to digital maps.  
   
-State data collection efforts succeed in collecting and submitting, processing and integrating XX% of the data proposed in the state's Statements of Work.  
+State data collection efforts succeed in collecting and submitting, processing and integrating XX% of the data proposed in the state's Statements of Work. Each submission (as well as resubmissions and data updates) throughout the three years of State's SOWs were tracked and inputted into the task management site http://task.usgin.org and given a specific task number and assignment. 
   
 Web applications built by AASG subrecipients using NGDS data and services include the follows:
   
