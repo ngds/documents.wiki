@@ -7,7 +7,7 @@ NIAB developer documents are located in organized wiki pages at https://github.c
 CKAN development code for NIAB and the user interface (http://www.geothermaldata.org) are available at https://github.com/ngds/ckanext-ngds tagged as v1.0.1. 
 
 ## State Contributions
-NGDS is currently harvesting 7,596 State Geothermal metadata records from http://catalog.usgin.org/geothermal/csw. These records include 353 NGDS tier 3 web services having 6,797,282 data points. An additional 162 WMS-only resources give access to digital maps. Real-time web service numbers can be viewed at https://docs.google.com/spreadsheet/ccc?key=0Aj28GAUldEyzdDZ1Y0k3VWpHSmgtUkpWaGE4eF93cEE&usp=sharing.  
+NGDS is currently harvesting 7,596 State Geothermal metadata records from http://catalog.usgin.org/geothermal/csw. These records include 353 NGDS tier 3 web services having 6,806,234 data points. An additional 162 WMS-only resources give access to digital maps. Real-time web service numbers can be viewed at https://docs.google.com/spreadsheet/ccc?key=0Aj28GAUldEyzdDZ1Y0k3VWpHSmgtUkpWaGE4eF93cEE&usp=sharing.  
   
 State data collection efforts succeed in collecting and submitting, processing and integrating XX% of the data proposed in the state's Statements of Work. Each submission (as well as resubmissions and data updates) throughout the three years of State's SOWs were tracked and inputted into the task management site http://task.usgin.org and given a specific task number and assignment. 2,019 such tasks were created.  All state-related data has been processed and all state submissions tasks are now closed.   
   
