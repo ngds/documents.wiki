@@ -10,7 +10,8 @@ Worksheet/Tab names in the workbook should be consistent and are discussed in th
 # Worksheets
 The two sheets that are expected to be completed by the data provider will be listed first; Data tab is followed by Metadata tab.
 ## Data
-All templates should have xxxURI, xxxName, Notes (not remarks, or description—only one free text additional information field unless there’s a compelling reason for more…), and Source. ‘xxx’ is a prefix that ideally is the same as the feature name in the service to be deployed, and the same prefix is used for this worksheet name and the field containing the URI for the feature in the content model. xxxURI, xxxName and Source are always mandatory. Note second place version number for the content model will need to increment if field names are changed or fields added.
+All templates should have xxxURI, xxxName, Notes (not remarks, or description—only one free text additional information field unless there’s a compelling reason for more…), and Source. ‘xxx’ is a prefix that ideally is the same as the feature name in the service to be deployed, and the same prefix is used for this worksheet name and the field containing the URI for the feature in the content model. xxxURI, xxxName and Source are always mandatory. Note second place version number for the content model will need to increment if field names are changed or fields added.  
+See https://github.com/ngds/documents/blob/master/SystemDesign/Field Naming Conventions for data delivery services for more information.
 ## Metadata
 This worksheet includes information about the data provider that will be used to create the metadata record describing the dataset loaded into the spreadsheet. Required values are a title, description (ab-stract), and originator for the dataset, along with a telephone number or e-mail address for each one.
 ## FieldList
