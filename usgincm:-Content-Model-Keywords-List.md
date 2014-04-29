@@ -5,6 +5,7 @@ Metadata for content models have an additional keyword that places them into the
 ##List of content models with usgincm: prefix
 
 * usgincm:Quaternary Fault
+* usgincm:Abandoned Mines
 * usgincm:Active Fault
 * usgincm:Aqueous Chemistry
 * usgincm:Borehole Lithology Intercepts
