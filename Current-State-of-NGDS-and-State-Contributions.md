@@ -21,7 +21,9 @@ Oregon DGMI Geothermal Data Map Application | http://www.oregongeology.org/sub/g
 West Virginia Geothermal Interactive Map | http://ims.wvgs.wvnet.edu/WVGeothermal/viewer.htm 
 Arizona Oil and Gas Wells Viewer | http://welldata.azogcc.az.gov/ 
 OH DNR Web Map Services Homepage | http://geosurvey.ohiodnr.gov/energy-resources/geothermal-energy/geothermal-gis-services 
-WGNHS Interactive Viewers and Downloadable Data | http://wisconsingeologicalsurvey.org/mapdata.htm 
+WGNHS Interactive Viewers and Downloadable Data | http://wisconsingeologicalsurvey.org/mapdata.htm
+CA | http://maps.conservation.ca.gov/doggr/index.html
+PA | ??
   
 The following are websites provided by AASG subrecipient Shawn Naylor, Indiana Geological Survey:  
 Overview of geothermal resources: http://igs.indiana.edu/Geothermal/  
