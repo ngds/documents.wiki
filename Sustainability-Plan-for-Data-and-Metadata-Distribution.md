@@ -1,4 +1,4 @@
-The following states are currently serving their own web services (but not hosting the metadata). They have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.
+The following states are currently serving their own web services (but not hosting the metadata). They have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.  
 NH - no response    
 KS - no response    
 MN - no response    
