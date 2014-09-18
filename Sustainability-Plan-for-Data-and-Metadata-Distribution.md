@@ -17,5 +17,5 @@ NM - negative response - cannot work on this through the end of the year
 Other potentials to offer GINstack funding:  
 MT - no web services, present and engaged at workshops  
 MO - no web services, present and engaged at workshops  
-NM - negative response, cannot do this through the end of the year   
+
 
