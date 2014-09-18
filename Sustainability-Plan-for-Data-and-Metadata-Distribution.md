@@ -12,6 +12,7 @@ AL - definite
 HI - definite   
 ID - definite    
 IN - no response  
+NM - negative response - cannot work on this through the end of the year
   
 Other potentials to offer GINstack funding:  
 MT - no web services, present and engaged at workshops  
