@@ -1,0 +1,24 @@
+States currently serving their own web services (but not hosting the metadata):  
+NH  
+KS  
+MN  
+WA  
+OR  
+WI  
+  
+These states have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.
+NH - no response    
+KS - no response    
+MN - no response    
+WA - no response    
+OR - meeting 2014-09-23 to discuss  
+WI - wants to have a meeting to discuss in October  
+  
+All other states rely on hubs to serve the web services. 6 states have been contacted and offered funding to deploy a GINstack in an attempt to move their data and metadata:  
+AK - negative response - check back  
+AL - definite   
+HI - definite   
+ID - definite    
+IN - no response  
+NM - negative response, cannot do this through the end of the year   
+
