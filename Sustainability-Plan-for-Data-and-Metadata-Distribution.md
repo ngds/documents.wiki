@@ -6,7 +6,7 @@ WA
 OR  
 WI  
   
-These states have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.
+These states have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.  
 NH - no response    
 KS - no response    
 MN - no response    
