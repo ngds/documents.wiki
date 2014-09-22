@@ -1,6 +1,6 @@
 The following states are currently serving their own web services (but not hosting the metadata). They have been initially approached about setting up a Geoportal instance or some other metadata management solution to move the metadata from the State Geothermal Repository.  
 NH - very interested in having a CSW implementation, but doesn't see it being implemented for a year due to an in-house GIS overhaul they're currently doing      
-KS - no response    
+KS - Mike sent response to Ken - still waiting to hear back from him   
 MN - no response    
 WA - no response    
 OR - meeting 2014-09-23 to discuss  
