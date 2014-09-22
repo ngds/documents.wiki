@@ -13,9 +13,9 @@ HI - definite
 ID - definite    
 IN - no response  
 NM - negative response - cannot work on this through the end of the year
+MT - sent offer 9-22-2014, no response yet
   
 Other potentials to offer GINstack funding:  
-MT - no web services, present and engaged at workshops  
 MO - no web services, present and engaged at workshops  
 
 
