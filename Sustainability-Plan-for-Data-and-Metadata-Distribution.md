@@ -7,7 +7,7 @@ OR - meeting 2014-09-23 to discuss
 WI - wants to have a meeting to discuss in October  
   
 All other states rely on hubs to serve the web services. 6 states have been contacted and offered funding to deploy a GINstack in an attempt to move their data and metadata:  
-AK - negative response - check back  
+AK - negative response - checked back on 9/23 to see if they want help with GeoPortal instead
 AL - definite   
 HI - definite   
 ID - definite    
