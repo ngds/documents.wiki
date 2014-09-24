@@ -1,21 +1,21 @@
 The following states are currently serving their own web services (but not hosting the metadata). They have been initially approached about setting up a **Geoportal** instance or some other metadata management solution to move the metadata from the State Geothermal Repository.  
-NH - very interested in having a CSW implementation, but doesn't see it being implemented for a year due to an in-house GIS overhaul they're currently doing      
-KS - Mike sent response to Ken - still waiting to hear back from him   
-MN - no response    
-WA - no response    
-OR - meeting 2014-09-23 to discuss  
-WI - wants to have a meeting to discuss in October  
+* NH - very interested in having a CSW implementation, but doesn't see it being implemented for a year due to an in-house GIS overhaul they're currently doing      
+* KS - Mike sent response to Ken - still waiting to hear back from him   
+* MN - no response    
+* WA - no response    
+* OR - meeting 2014-09-23 to discuss  
+* WI - wants to have a meeting to discuss in October  
   
 All other states rely on hubs to serve the web services. 6 states have been contacted and offered funding to deploy a **GINstack** in an attempt to move their data and metadata:  
-AK - negative response - checked back on 9/23 to see if they want help with GeoPortal instead  
-AL - definite   
-HI - definite   
-ID - definite    
-IN - interested in learning more - telecon on 2014-09-26   
-NM - negative response - cannot work on this through the end of the year  
-MT - definite
+* AK - negative response - checked back on 9/23 to see if they want help with GeoPortal instead  
+* AL - definite   
+* HI - definite   
+* ID - definite    
+* IN - interested in learning more - telecon on 2014-09-26   
+* NM - negative response - cannot work on this through the end of the year  
+* MT - definite
   
 Other potentials to offer GINstack funding:  
-MO - no web services, present and engaged at workshops  
+* MO - no web services, present and engaged at workshops  
 
 
