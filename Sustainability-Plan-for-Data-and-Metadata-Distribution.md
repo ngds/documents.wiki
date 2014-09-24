@@ -11,7 +11,7 @@ AK - negative response - checked back on 9/23 to see if they want help with GeoP
 AL - definite   
 HI - definite   
 ID - definite    
-IN - no response  
+IN - interested in learning more - telecon on 2014-09-26   
 NM - negative response - cannot work on this through the end of the year  
 MT - definite
   
