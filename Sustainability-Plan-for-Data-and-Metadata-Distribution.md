@@ -3,7 +3,7 @@ The following states are currently serving their own web services (but not hosti
 * KS - Mike sent response to Ken - still waiting to hear back from him   
 * MN - no response    
 * WA - no response    
-* OR - meeting 2014-09-23 to discuss  
+* OR - meeting 2014-09-23 to discuss; they are very interested and would be in line with other OR agencies if they moved to GeoPortal. Without funding, this would have to be moved down priority from their other contracts. Also, how many documents do we house for them at AASG repo, not just links to their servers? What options can we give to people to host their own documents as well as metadata?  
 * WI - wants to have a meeting to discuss in October  
   
 All other states rely on hubs to serve the web services. 6 states have been contacted and offered funding to deploy a **GINstack** in an attempt to move their data and metadata:  
