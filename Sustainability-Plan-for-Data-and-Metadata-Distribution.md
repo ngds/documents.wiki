@@ -13,7 +13,7 @@ All other states rely on hubs to serve the web services. 7 states have been cont
 * ID - definite    
 * IN - interested in learning more - telecon on 2014-09-26   
 * NM - negative response - cannot work on this through the end of the year  
-* MT - definite
+* MT - definite - filled out both surveys right away
   
 Other potentials to offer GINstack funding:  
 * MO - no web services, present and engaged at workshops  
