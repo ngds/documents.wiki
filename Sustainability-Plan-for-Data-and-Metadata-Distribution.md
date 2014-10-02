@@ -10,7 +10,7 @@ All other states rely on hubs to serve the web services. 7 states have been cont
 * AK - negative response - checked back on 9/23 to see if they want help with GeoPortal instead  
 * AL - definite   
 * HI - definite   
-* ID - definite    
+* ID - definite - - sent a reminder email to fill out google form on 10/1   
 * IN - interested in learning more - telecon on 2014-09-26   
 * NM - negative response - cannot work on this through the end of the year  
 * MT - definite  
@@ -19,15 +19,15 @@ Other potentials to offer GINstack funding:
 * MO - no web services, present and engaged at workshops  
  
   
-The second, more broad email (Metadata Management Proposal) was sent out on 9/26/2014, which got more responses. Here are the state responses:  
-* MT -  
-* AL -  
-* IN -  
+The second, more broad email (**Metadata Management Proposal**) was sent out on 9/26/2014, which got more responses. Here are the state responses:  
+* MT - previously offered GINstacker  
+* AL - previously offered GINstacker  
+* IN - previously offered GINstacker  
 * UT -  
 * ND -  
-* WI -  
+* WI - previously approached about GeoPortal - wants to chat in October  
 * DE -  
 * TX -  
-* HI -  
+* HI - previously offered GINstack  
 * MI -  
 
