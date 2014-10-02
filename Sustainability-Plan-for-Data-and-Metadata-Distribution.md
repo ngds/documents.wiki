@@ -8,14 +8,26 @@ The following states are currently serving their own web services (but not hosti
   
 All other states rely on hubs to serve the web services. 7 states have been contacted and offered funding to deploy a **GINstack** in an attempt to move their data and metadata; we are obligated to have 6 GINstacks installed:  
 * AK - negative response - checked back on 9/23 to see if they want help with GeoPortal instead  
-* AL - definite - first to fill out the Financial Survey and the Metadata Management Proposal  
+* AL - definite   
 * HI - definite   
 * ID - definite    
 * IN - interested in learning more - telecon on 2014-09-26   
 * NM - negative response - cannot work on this through the end of the year  
-* MT - definite - filled out both surveys right away
+* MT - definite  
   
 Other potentials to offer GINstack funding:  
 * MO - no web services, present and engaged at workshops  
-
+ 
+  
+The second, more broad email (Metadata Management Proposal) was sent out on 9/26/2014, which got more responses. Here are the state responses:  
+* MT -  
+* AL -  
+* IN -  
+* UT -  
+* ND -  
+* WI -  
+* DE -  
+* TX -  
+* HI -  
+* MI -  
 
