@@ -2,9 +2,9 @@
 
 Metadata for content models have an additional keyword that places them into the NGDS faceted search list using the usgincm: prefix. Metadata may include one or more content model keywords that apply. Content Models and summaries can be found at http://schemas.usgin.org/models/. 
   
-##Using the usgincm: keywords in metadata for publishing tier 3 data from harvest into NGDS main CKAN aggregator  
+##Using the usgincm:keywords in metadata for publishing tier 3 data from harvest into NGDS main CKAN aggregator  
 
-[usginmodelsAPI](https://github.com/usgin/usginmodels)  
+[usginmodelsAPI](https://github.com/usgin/usginmodels) will be modified to include a look-up for the keywords based on the content model coded in the metadata record. See [usginmodels.get_model(uri)](https://github.com/usgin/usginmodels#usginmodelsget_modeluri).  
   
 
 
