@@ -46,7 +46,8 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Hydraulic Properties
 * usgincm:Mineral Recovery Brines
 * usgincm:Physical Sample
-* usgincm:Powell Cummings Geothermometry
+* usgincm:Powell Cummings Geothermometry.GasAnalysis
+* usgincm:Powell Cummings Geothermometry.LiquidAnalysis
 * usgincm:Power Plant Production
 * usgincm:Radiogenic Heat Production
 * usgincm:Rock Chemistry.USeries
