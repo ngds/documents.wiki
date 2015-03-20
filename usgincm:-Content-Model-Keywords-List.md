@@ -25,6 +25,7 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Aqueous Chemistry.GasIsotopes
 * usgincm:Aqueous Chemistry.IsotopesDissolved
 * usgincm:Aqueous Chemistry.SingleAnalyte
+* usgincm:Aqueous Chemistry.MineralRecoveryBrine
 * usgincm:Borehole Lithology Intercepts
 * usgincm:Borehole Lithology Interval Feature
 * usgincm:Borehole Temperature Observation
@@ -43,6 +44,7 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Heat Flow
 * usgincm:Heat Pump Facility
 * usgincm:Hydraulic Properties
+* usgincm:Mineral Recovery Brines
 * usgincm:Physical Sample
 * usgincm:Powell Cummings Geothermometry
 * usgincm:Power Plant Production
@@ -56,6 +58,7 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Rock Chemistry.Volatiles
 * usgincm:Rock Chemistry.NobleGases
 * usgincm:Rock Chemistry.SingleAnalytes
+* usgincm:Rock Chemistry.MineralRecoveryBrine
 * usgincm:Seismic Event Hypocenter
 * usgincm:Thermal Conductivity Observation
 * usgincm:Hot Spring Feature
