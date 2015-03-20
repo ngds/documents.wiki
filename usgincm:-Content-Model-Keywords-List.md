@@ -13,7 +13,18 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Quaternary Fault
 * usgincm:Abandoned Mines
 * usgincm:Active Fault
-* usgincm:Aqueous Chemistry
+* usgincm:Aqueous Chemistry.WaterQuality
+* usgincm:Aqueous Chemistry.CommonAnalytes
+* usgincm:Aqueous Chemistry.BaseMetals
+* usgincm:Aqueous Chemistry.MajorDissolvedConstituents
+* usgincm:Aqueous Chemistry.MinorDissolvedConstituents
+* usgincm:Aqueous Chemistry.Nitrogen
+* usgincm:Aqueous Chemistry.WaterDissolvedGas
+* usgincm:Aqueous Chemistry.FreeGas
+* usgincm:Aqueous Chemistry.WaterIsotopes
+* usgincm:Aqueous Chemistry.GasIsotopes
+* usgincm:Aqueous Chemistry.IsotopesDissolved
+* usgincm:Aqueous Chemistry.SingleAnalyte
 * usgincm:Borehole Lithology Intercepts
 * usgincm:Borehole Lithology Interval Feature
 * usgincm:Borehole Temperature Observation
@@ -36,7 +47,15 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Powell Cummings Geothermometry
 * usgincm:Power Plant Production
 * usgincm:Radiogenic Heat Production
-* usgincm:Rock Chemistry
+* usgincm:Rock Chemistry.USeries
+* usgincm:Rock Chemistry.Isotopes
+* usgincm:Rock Chemistry.TraceElements
+* usgincm:Rock Chemistry.WRMajorElements
+* usgincm:Rock Chemistry.StableIsotopes
+* usgincm:Rock Chemistry.RareEarths
+* usgincm:Rock Chemistry.Volatiles
+* usgincm:Rock Chemistry.NobleGases
+* usgincm:Rock Chemistry.SingleAnalytes
 * usgincm:Seismic Event Hypocenter
 * usgincm:Thermal Conductivity Observation
 * usgincm:Hot Spring Feature
