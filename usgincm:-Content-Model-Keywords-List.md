@@ -8,7 +8,7 @@ Metadata for content models have an additional keyword that places them into the
   
 
 
-##List of content models with usgincm: prefix
+##List of content models with usgincm: prefix.  Keywords are not case sensitive.
 
 * usgincm:Quaternary Fault
 * usgincm:Abandoned Mines
