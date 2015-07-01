@@ -84,4 +84,7 @@ Content model           | Namespace
 **Contour Lines**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/contours/1.0 
 **Direct Use Feature**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/directusesite/1.5
 **Fluid Flux Injection and Disposal**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/fluidfluxinjection/1.1
-
+**Geologic Contact Feature**| http://xmlns.geosciml.org/geosciml-portrayal/2.0
+**Geologic Fault Feature / Shear Displacement Structure**| http://xmlns.geosciml.org/geosciml-portrayal/2.0
+**Geologic Reservoir**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/GeologicReservoir/0.2
+**Geologic Units**|http://xmlns.geosciml.org/geosciml-portrayal/2.0
