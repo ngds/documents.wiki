@@ -81,3 +81,5 @@ Content model           | Namespace
 **Borehole Lithology Intercepts**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/bhlithintercept/1.1
 **Borehole Lithology Interval Feature**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/bhlithinterval/0.9
 **Borehole Temperature Observation**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/boreholetemperature/1.5
+**Contour Lines**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/contours/1.0 
+**Direct Use Feature**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/directusesite/1.5
