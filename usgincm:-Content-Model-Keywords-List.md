@@ -73,4 +73,6 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:GeoSciML
 
 ##Content model URIs
-*Abandoned Mines:
+Content model       | Namespace
+--------------      | ----------------------------------------------
+**Abandoned Mines** |
