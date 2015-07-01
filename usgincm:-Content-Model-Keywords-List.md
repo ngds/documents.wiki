@@ -88,3 +88,25 @@ Content model           | Namespace
 **Geologic Fault Feature / Shear Displacement Structure**| http://xmlns.geosciml.org/geosciml-portrayal/2.0
 **Geologic Reservoir**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/GeologicReservoir/0.2
 **Geologic Units**|http://xmlns.geosciml.org/geosciml-portrayal/2.0
+**Geothermal Area**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/geothermalarea/0.7
+**Geothermal Metadata Compilation**| http://www.isotc211.org/2005/gmd
+**Geothermal Power Plant Facility**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/PowerPlantFacility/0.2
+**Gravity Stations**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/GravityStation/0.1
+**Heat Flow**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/heatflow/1.3
+**Heat Pump Facility**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/HeatPumpFacility/0.6
+**Hydraulic Properties**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/HydraulicProperties/1.1
+**Mineral Recovery Brines**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/MineralRecoveryBrines
+**Physical Sample**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/physicalsample/0.8
+**Powell and Cumming Geothermometry**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/geothermometry/2.0
+**Power Plant Production**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/PowerPlantProduction/1.0
+**Radiogenic Heat Production**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/radiogenicheatproduction/0.5
+**Rock Chemistry**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/rockchemistry/0.4
+**Seismic Event Hypocenter**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/hypocenter/1.7
+**Thermal Conductivity Observation**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/thermalconductivity/2.2
+**Thermal/Hot Spring Feature**|http://stategeothermaldata.org/uri-gin/aasg/xmlschema/thermalspring/1.8
+**Volcanic Vents**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/volcanicvent/1.4
+**Well Fluid Production**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/fluidproduction/1.1
+**Well Header Observation**|http://stategeothermaldata.org/uri-gin/aasg/xmlschema/wellheader/1.5
+**Well Log Observation**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/welllog/0.8
+**Well Tests**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/WellTest/1.0
+
