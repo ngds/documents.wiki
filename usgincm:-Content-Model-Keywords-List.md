@@ -75,4 +75,4 @@ Metadata for content models have an additional keyword that places them into the
 ##Content model URIs
 Content model           | Namespace
 ------------------      | ----------------------------------------------------------------
-Abandoned Mines         | http://stategeothermaldata.org/uri-gin/aasg/xmlschema/mines/0.3
+AbandonedMines          | http://stategeothermaldata.org/uri-gin/aasg/xmlschema/mines/0.3
