@@ -71,3 +71,6 @@ Metadata for content models have an additional keyword that places them into the
 * usgincm:Well Log Observation
 * usgincm:Well Tests
 * usgincm:GeoSciML
+
+##Content model URIs
+*Abandoned Mines:
