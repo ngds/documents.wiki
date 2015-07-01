@@ -83,3 +83,5 @@ Content model           | Namespace
 **Borehole Temperature Observation**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/boreholetemperature/1.5
 **Contour Lines**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/contours/1.0 
 **Direct Use Feature**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/directusesite/1.5
+**Fluid Flux Injection and Disposal**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/fluidfluxinjection/1.1
+
