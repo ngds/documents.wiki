@@ -74,8 +74,10 @@ Metadata for content models have an additional keyword that places them into the
 
 ##Content model URIs
 Content model           | Namespace
-------------------      | ----------------------------------------------------------------
+------------------      | --------------------------------------------------------------------------------
 **Abandoned Mines**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/mines/0.3
 **Active Fault**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/activefault/1.2
 **Aqueous Chemistry**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/aqueouschemistry/1.10
 **Borehole Lithology Intercepts**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/bhlithintercept/1.1
+**Borehole Lithology Interval Feature**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/bhlithinterval/0.9
+**Borehole Temperature Observation**| http://stategeothermaldata.org/uri-gin/aasg/xmlschema/boreholetemperature/1.5
